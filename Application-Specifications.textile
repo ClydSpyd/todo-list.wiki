@@ -1,0 +1,53 @@
+APPLICATION SPECIFICATIONS
+
+Overview
+
+The application is built using the Model-View-Controller (MVC) design pattern and as such separates the programme’s concerns into three interconnected objects -
+
+Model: The central object which contains the underlying logical data 
+structure of the application
+
+View: A representation of the information contained within the app. 
+Manipulates the DOM and displays the information to the user.
+Controller: Receives user input and connects model and view objects
+
+***
+
+
+File break-down
+
+Below are listed the files which make up the to-do-list app.
+	
+	HTML
+
+
+	Index.html – Creates the apps basic structure and initial DOM
+
+***
+
+CSS
+
+
+	Index.css – Defines app-specific CSS styles
+	Base.css – Defines common styles
+
+
+***
+
+JavaScript
+
+	Controller.js – Takes a model and view and acts as the controller between them. Contains methods to listen for and handle all user actions.
+
+	Model.js – Creates a new Model instance and hooks up the storage. Contains methods for managing app data.
+
+
+	View.js – View that abstracts away the browser's DOM completely. Contains methods for displaying app data to user.
+
+	App.js – initiates Model, View and Controller objects, creating an instance of the program
+
+	Store.js - Creates a new client-side storage object and will create an empty collection if no collection already exists. 
+
+	Template.js – Provides template function for displaying items and controlling button states
+
+	Helpers.js – Provides a number of auxiliary functions
+
